@@ -4,6 +4,17 @@
 `main` 分支每次推送都会由 CI 重新构建，并把 jar 更新到当前版本号对应的 Release，
 因此这里按**日期**记录值得注意的变化；更早的历史见 `git log`。
 
+## 2026-11-27
+
+### 工程
+- **移除内嵌的第三方模组语言文件**：`assets/` 下 `biomesoplenty`、`dnt`、`terralith`、
+  `travelersbackpack`、`xaerobetterpvp`、`xaerominimap`、`xaeroworldmap` 七个命名空间的
+  `en_us.json` / `zh_cn.json`（共 14 个文件）是升级 1.21.1 时整份拷进来的上游原文
+  （例如 `xaerominimap/zh_cn.json` 605 个键全是 `gui.xaero_*`），版权归各上游模组作者，
+  与本模组 All Rights Reserved 的许可证冲突，也不再随包分发。
+  装了对应模组时中文由原模组自己提供；需要额外补译的，做成资源包即可。
+  旧文件可从 git 历史 `d616bfd` 取回。
+
 ## 2026-10-15
 
 ### 新增
