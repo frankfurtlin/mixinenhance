@@ -1,5 +1,11 @@
 # 变更记录
 
+## 2026-11-28
+
+### 优化
+- 游戏内显示名从 `AAAMixinenhance` 改回 `MixinEnhance`（不再靠 AAA 前缀在模组列表里抢排序）；
+  模组 id、jar 名与配置路径都没变，旧配置直接沿用。
+
 本模组的版本号跟随 Minecraft 版本（当前 `26.3`，见 `gradle.properties` 的 `mod_version`）。
 `main` 分支每次推送都会由 CI 重新构建，并把 jar 更新到当前版本号对应的 Release，
 因此这里按**日期**记录值得注意的变化；更早的历史见 `git log`。

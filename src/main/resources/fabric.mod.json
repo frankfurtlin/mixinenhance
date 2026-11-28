@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "mixinenhance",
   "version": "${version}",
-  "name": "AAAMixinenhance",
+  "name": "MixinEnhance",
   "description": "原版游戏增强",
   "authors": [
     "Frankfurtlin"
